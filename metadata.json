@@ -1,0 +1,6 @@
+{
+  "name": "MapleWing Safe Drone Lab",
+  "description": "A toddler-friendly Canadian English and NIST CSF 2.0 drone autonomy, Linux computer vision, edge deep learning, and zero-leak Python/C++ learning lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
